@@ -1,4 +1,4 @@
-const state={items:[],query:"",sections:new Set(),tags:new Set(),collapsed:new Set(),filterQuery:""};
+const state={items:[],query:"",sections:new Set(),tags:new Set(),collapsed:new Set(),filterQuery:"",recent:false};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function linkify(text){
@@ -38,6 +38,7 @@ function render(){
   const items=visibleItems();
   $("meta").textContent=`${state.items.length} items · ${new Set(state.items.map(i=>i.section)).size} chapters`;
   if(!items.length){$("content").innerHTML='<p class="empty">Nothing matches.</p>';renderSelected();return;}
+  if(state.recent){const list=items.slice().sort((a,b)=>String(b.sharedOn||"").localeCompare(String(a.sharedOn||"")));$("content").innerHTML=`<section class="section"><div class="section-head"><span class="section-num">00</span><span class="section-title">Recently added</span><span class="section-count">${list.length} items</span></div><div class="cards">${list.map(i=>`<article class="card"><h3>${esc(i.title)}</h3><div class="details">${linkify(i.details)}</div><div class="tags">${(i.tags||[]).map(t=>`<button class="tag" data-tag="${esc(t)}">${esc(t)}</button>`).join("")}</div><div class="source"><span>${esc(i.section)}</span><span>${esc(i.sharedOn||"")}</span>${i.creator?`<span>${esc(i.creator)}</span>`:""}${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">Source</a>`:""}<button class="share" data-share="${esc(i.title)}">Share</button></div></article>`).join("")}</div></section>`;renderSelected();return;}
   const groups=new Map();
   items.forEach(i=>{if(!groups.has(i.section))groups.set(i.section,[]);groups.get(i.section).push(i);});
   // Preserve first-appearance section order from data.json, sort within section.
@@ -53,7 +54,7 @@ function render(){
         <div class="source">
           <span>${esc(i.sharedOn||"")}</span>
           ${i.creator?`<span>${esc(i.creator)}</span>`:""}
-          ${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">Source</a>`:""}
+          ${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">Source</a>`:""}<button class="share" data-share="${esc(i.title)}">Share</button>
         </div>
       </article>`).join("")}</div>`;
     return `<section class="section">
@@ -87,12 +88,15 @@ $("sheetBackdrop").addEventListener("click",closeSheet);
 $("applyFilters").addEventListener("click",closeSheet);
 $("clearFilters").addEventListener("click",()=>{state.sections.clear();state.tags.clear();renderFilters();render();});
 $("filterSearch").addEventListener("input",e=>{state.filterQuery=e.target.value;renderFilters();});
+$("recentBtn").addEventListener("click",()=>{state.recent=!state.recent;$("recentBtn").textContent=state.recent?"By chapter":"Recently added";render();});
 $("expandAll").addEventListener("click",()=>{state.collapsed.clear();render();});
-$("collapseAll").addEventListener("click",()=>{state.collapsed=new Set(state.items.map(i=>i.section));render();});
+$("collapseAll").addEventListener("click",()=>{state.collapsed=new Set(state.items.map(i=>i.section));const day=Math.floor(Date.now()/86400000);const d=state.items[day%state.items.length];if(d){const el=$("daily");el.hidden=false;el.innerHTML=`<p class="daily-kicker">Today · ${new Date().toLocaleDateString(undefined,{month:"long",day:"numeric",year:"numeric"})}</p><h2>${esc(d.title)}</h2><p class="daily-chapter">${esc(d.section)} · Added ${esc(d.sharedOn||"")}</p><div class="details">${linkify(d.details)}</div><button class="share" data-share="${esc(d.title)}">Share</button>`;}render();});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("sheet").hidden)closeSheet();});
 document.addEventListener("click",e=>{
   const head=e.target.closest("[data-section]");
   if(head){const s=head.dataset.section;state.collapsed.has(s)?state.collapsed.delete(s):state.collapsed.add(s);render();return;}
+  const share=e.target.closest("[data-share]");
+  if(share){const i=state.items.find(x=>x.title===share.dataset.share);if(i){const text=`${i.title}\n${i.section}\n\n${i.details}${i.url?`\n\nSource: ${i.url}`:""}`;if(navigator.share){navigator.share({title:i.title,text}).catch(()=>{});}else{navigator.clipboard&&navigator.clipboard.writeText(text);share.textContent="Copied";setTimeout(()=>share.textContent="Share",1500);}}return;}
   const tag=e.target.closest("[data-tag]");
   if(tag){state.tags.add(tag.dataset.tag);render();window.scrollTo({top:0});return;}
   const remove=e.target.closest("[data-remove]");
@@ -107,5 +111,7 @@ document.addEventListener("click",e=>{
 
 fetch("data.json")
   .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
-  .then(data=>{state.items=data.items||[];state.collapsed=new Set(state.items.map(i=>i.section));render();})
+  .then(data=>{state.items=data.items||[];state.collapsed=new Set(state.items.map(i=>i.section));const day=Math.floor(Date.now()/86400000);const d=state.items[day%state.items.length];if(d){const el=$("daily");el.hidden=false;el.innerHTML=`<p class="daily-kicker">Today · ${new Date().toLocaleDateString(undefined,{month:"long",day:"numeric",year:"numeric"})}</p><h2>${esc(d.title)}</h2><p class="daily-chapter">${esc(d.section)} · Added ${esc(d.sharedOn||"")}</p><div class="details">${linkify(d.details)}</div><button class="share" data-share="${esc(d.title)}">Share</button>`;}render();})
   .catch(()=>{$("content").innerHTML='<p class="empty">Could not load data.json. Serve this folder over HTTP, not file://.</p>';});
+
+if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{});}

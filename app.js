@@ -81,7 +81,7 @@ function renderFilters(){
 function openSheet(){renderFilters();$("sheet").hidden=false;$("sheetBackdrop").hidden=false;document.body.style.overflow="hidden";$("filterSearch").focus();}
 function closeSheet(){$("sheet").hidden=true;$("sheetBackdrop").hidden=true;document.body.style.overflow="";}
 
-$("search").addEventListener("input",e=>{state.query=e.target.value;render();});
+$("search").addEventListener("input",e=>{state.query=e.target.value;render();window.scrollTo({top:0,behavior:"instant"});});
 $("filterBtn").addEventListener("click",openSheet);
 $("sheetClose").addEventListener("click",closeSheet);
 $("sheetBackdrop").addEventListener("click",closeSheet);

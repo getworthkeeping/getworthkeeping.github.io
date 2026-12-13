@@ -39,7 +39,7 @@ function doSearch(){clearMarks();const q=searchInput.value.trim();if(q.length<2)
  const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
  const re=new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi");
  nodes.forEach(n=>{if(!re.test(n.textContent))return;re.lastIndex=0;const frag=document.createDocumentFragment();let last=0,m;while((m=re.exec(n.textContent))){frag.append(document.createTextNode(n.textContent.slice(last,m.index)));const mark=document.createElement("mark");mark.className="report-hit";mark.textContent=m[0];frag.append(mark);hits.push(mark);last=m.index+m[0].length;}frag.append(document.createTextNode(n.textContent.slice(last)));n.replaceWith(frag);});
- hitsEl.textContent=hits.length?`${hits.length} found`:"No matches";
+ hitsEl.textContent=hits.length?`${hits.length} found`:"No matches";if(!hits.length)window.scrollTo({top:0,behavior:"instant"});
  if(hits.length)goHit(0);
 }
 function goHit(i){if(!hits.length)return;hitIdx=(i+hits.length)%hits.length;hits.forEach((h,j)=>h.classList.toggle("current",j===hitIdx));hits[hitIdx].scrollIntoView({behavior:"smooth",block:"center"});hitsEl.textContent=`${hitIdx+1} of ${hits.length}`;}

@@ -90,7 +90,7 @@ $("clearFilters").addEventListener("click",()=>{state.sections.clear();state.tag
 $("filterSearch").addEventListener("input",e=>{state.filterQuery=e.target.value;renderFilters();});
 $("recentBtn").addEventListener("click",()=>{state.recent=!state.recent;$("recentBtn").textContent=state.recent?"By chapter":"Recently added";render();});
 $("expandAll").addEventListener("click",()=>{state.collapsed.clear();render();});
-$("collapseAll").addEventListener("click",()=>{state.collapsed=new Set(state.items.map(i=>i.section));const day=Math.floor(Date.now()/86400000);const d=state.items[day%state.items.length];if(d){const el=$("daily");el.hidden=false;el.innerHTML=`<p class="daily-kicker">Today · ${new Date().toLocaleDateString(undefined,{month:"long",day:"numeric",year:"numeric"})}</p><h2>${esc(d.title)}</h2><p class="daily-chapter">${esc(d.section)} · Added ${esc(d.sharedOn||"")}</p><div class="details">${linkify(d.details)}</div><button class="share" data-share="${esc(d.title)}">Share</button>`;}render();});
+$("collapseAll").addEventListener("click",()=>{state.collapsed=new Set(state.items.map(i=>i.section));render();});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("sheet").hidden)closeSheet();});
 document.addEventListener("click",e=>{
   const head=e.target.closest("[data-section]");
@@ -111,7 +111,7 @@ document.addEventListener("click",e=>{
 
 fetch("data.json")
   .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
-  .then(data=>{state.items=data.items||[];state.collapsed=new Set(state.items.map(i=>i.section));const day=Math.floor(Date.now()/86400000);const d=state.items[day%state.items.length];if(d){const el=$("daily");el.hidden=false;el.innerHTML=`<p class="daily-kicker">Today · ${new Date().toLocaleDateString(undefined,{month:"long",day:"numeric",year:"numeric"})}</p><h2>${esc(d.title)}</h2><p class="daily-chapter">${esc(d.section)} · Added ${esc(d.sharedOn||"")}</p><div class="details">${linkify(d.details)}</div><button class="share" data-share="${esc(d.title)}">Share</button>`;}render();})
+  .then(data=>{state.items=data.items||[];state.collapsed=new Set(state.items.map(i=>i.section));render();})
   .catch(()=>{$("content").innerHTML='<p class="empty">Could not load data.json. Serve this folder over HTTP, not file://.</p>';});
 
 if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{});}

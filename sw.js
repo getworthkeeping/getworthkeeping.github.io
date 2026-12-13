@@ -1,4 +1,4 @@
-const C="worth-keeping-v5";
+const C="worth-keeping-v6";
 const ASSETS=["./","index.html","styles.css","app.js","data.json","report.html","report.js","keyboard.js","favicon.svg","manifest.webmanifest","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()));});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));});

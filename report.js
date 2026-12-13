@@ -15,7 +15,7 @@ fetch("data.json").then(r=>r.json()).then(data=>{
  document.getElementById("reportMeta").textContent=`${items.length} essentials · ${chapters.length} chapters · Updated ${new Date().toLocaleDateString(undefined,{month:"long",day:"numeric",year:"numeric"})}`;
  const tags=[...new Set(items.flatMap(i=>i.tags||[]))];
  document.getElementById("report").innerHTML=`
- <section class="report-lead"><p>Read together, this is not a pile of reels. It is a operating system in chapters: improve the person, allocate the money, reach the opportunity, use the tools, steady the mind, choose stories well, and think in patterns. Self Improvement leads because every other chapter compounds from it.</p>
+ <section class="report-lead"><p>Read together, this is not a pile of reels. It is an operating system in chapters: improve the person, allocate the money, reach the opportunity, use the tools, steady the mind, choose stories well, and think in patterns. Self Improvement leads because every other chapter compounds from it.</p>
  <p>The through line is consistency with verification. Habits repeat daily, money splits every paycheck, learning runs thirty days, forecasts get fact checked, links go to official sources, and unfinished series get skipped. Keep what is complete, useful, and true enough to act on.</p></section>
  ${chapters.map((ch,idx)=>{const list=items.filter(i=>i.section===ch);return `<section class="section"><div class="section-head"><span class="section-num">${String(idx+1).padStart(2,"0")}</span><span class="section-title">${esc(ch)}</span><span class="section-count">${list.length} items</span></div>
  <p class="report-synth">${esc(SYNTH[ch]||"New chapter, kept because it earned its place.")}</p>

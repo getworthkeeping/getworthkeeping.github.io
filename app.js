@@ -107,5 +107,5 @@ document.addEventListener("click",e=>{
 
 fetch("data.json")
   .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
-  .then(data=>{state.items=data.items||[];render();})
+  .then(data=>{state.items=data.items||[];state.collapsed=new Set(state.items.map(i=>i.section));render();})
   .catch(()=>{$("content").innerHTML='<p class="empty">Could not load data.json. Serve this folder over HTTP, not file://.</p>';});

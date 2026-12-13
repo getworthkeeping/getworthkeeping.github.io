@@ -89,3 +89,8 @@ footer{text-align:center;color:var(--muted);font-family:var(--serif);font-style:
 .report-item{padding:20px 0;border-top:1px solid var(--line)}
 .report-item h3{font-family:var(--serif);font-size:26px;font-weight:550;margin:0 0 10px}
 .report .tag{display:inline-block}
+
+mark.report-hit{background:var(--gold);color:#111;border-radius:3px;padding:0 2px}
+mark.report-hit.current{outline:2px solid var(--ink)}
+#reportNext{padding:0 20px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:600}
+#reportHits{color:var(--muted);margin-right:12px}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Worth Keeping</title>
+<meta name="description" content="The essentials, retained.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="ring" aria-hidden="true"></div>
+  <h1>Worth Keeping</h1>
+  <p class="subtitle">The essentials, retained.</p>
+  <p class="meta" id="meta"></p>
+</header>
+
+<div class="toolbar" role="search">
+  <label class="search">
+    <span class="sr-only">Search</span>
+    <input id="search" type="search" placeholder="Search titles, details, tags" autocomplete="off">
+  </label>
+  <button id="filterBtn" type="button">Filter <span id="filterBadge" class="badge" hidden></span></button>
+</div>
+
+<div id="selected" class="selected" aria-live="polite"></div>
+
+<div class="controls">
+  <button id="expandAll" type="button">Expand all</button>
+  <span aria-hidden="true">·</span>
+  <button id="collapseAll" type="button">Collapse all</button>
+</div>
+
+<main id="content"><p class="empty">Loading…</p></main>
+<footer>Worth Keeping</footer>
+
+<div id="sheetBackdrop" class="backdrop" hidden></div>
+<section id="sheet" class="sheet" hidden aria-label="Filters" role="dialog" aria-modal="true">
+  <div class="sheet-head">
+    <h2>Filter</h2>
+    <button id="sheetClose" type="button" aria-label="Close filters">×</button>
+  </div>
+  <label class="search sheet-search">
+    <span class="sr-only">Search sections and tags</span>
+    <input id="filterSearch" type="search" placeholder="Search sections and tags" autocomplete="off">
+  </label>
+  <h3>Sections</h3>
+  <div id="sectionFilters" class="filter-list"></div>
+  <h3>Tags</h3>
+  <div id="tagFilters" class="filter-list"></div>
+  <div class="sheet-foot">
+    <button id="clearFilters" type="button">Clear all</button>
+    <button id="applyFilters" type="button" class="primary">Show items</button>
+  </div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>

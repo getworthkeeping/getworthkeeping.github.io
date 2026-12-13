@@ -38,7 +38,7 @@ function render(){
   const items=visibleItems();
   $("meta").textContent=`${state.items.length} items · ${new Set(state.items.map(i=>i.section)).size} chapters`;
   if(!items.length){$("content").innerHTML='<p class="empty">Nothing matches.</p>';renderSelected();return;}
-  if(state.recent){const list=items.slice().sort((a,b)=>String(b.sharedOn||"").localeCompare(String(a.sharedOn||"")));$("content").innerHTML=`<section class="section"><div class="section-head"><span class="section-num">00</span><span class="section-title">Recently added</span><span class="section-count">${list.length} items</span></div><div class="cards">${list.map(i=>`<article class="card"><h3>${esc(i.title)}</h3><div class="details">${linkify(i.details)}</div><div class="tags">${(i.tags||[]).map(t=>`<button class="tag" data-tag="${esc(t)}">${esc(t)}</button>`).join("")}</div><div class="source"><span>${esc(i.section)}</span><span>${esc(i.sharedOn||"")}</span>${i.creator?`<span>${esc(i.creator)}</span>`:""}${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">Source</a>`:""}<button class="share" data-share="${esc(i.title)}">Share</button></div></article>`).join("")}</div></section>`;renderSelected();return;}
+  if(state.recent){const list=items.slice().sort((a,b)=>String(b.sharedOn||"").localeCompare(String(a.sharedOn||"")));$("content").innerHTML=`<section class="section"><div class="section-head"><span class="section-num">00</span><span class="section-title">Recently added</span><span class="section-count">${list.length} items</span></div><div class="cards">${list.map(i=>`<article class="card"><h3>${esc(i.title)}</h3><div class="details">${linkify(i.details)}</div><div class="tags">${(i.tags||[]).map(t=>`<button class="tag" data-tag="${esc(t)}">${esc(t)}</button>`).join("")}</div><div class="source"><span>${esc(i.section)}</span><span>${esc(i.sharedOn||"")}</span>${i.creator?`<span>${esc(i.creator)}</span>`:""}${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">Source</a>`:""}</div></article>`).join("")}</div></section>`;renderSelected();return;}
   const groups=new Map();
   items.forEach(i=>{if(!groups.has(i.section))groups.set(i.section,[]);groups.get(i.section).push(i);});
   // Preserve first-appearance section order from data.json, sort within section.
@@ -54,7 +54,7 @@ function render(){
         <div class="source">
           <span>${esc(i.sharedOn||"")}</span>
           ${i.creator?`<span>${esc(i.creator)}</span>`:""}
-          ${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">Source</a>`:""}<button class="share" data-share="${esc(i.title)}">Share</button>
+          ${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">Source</a>`:""}
         </div>
       </article>`).join("")}</div>`;
     return `<section class="section">
@@ -95,8 +95,6 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("sheet").hidden)
 document.addEventListener("click",e=>{
   const head=e.target.closest("[data-section]");
   if(head){const s=head.dataset.section;state.collapsed.has(s)?state.collapsed.delete(s):state.collapsed.add(s);render();return;}
-  const share=e.target.closest("[data-share]");
-  if(share){const i=state.items.find(x=>x.title===share.dataset.share);if(i){const text=`${i.title}\n${i.section}\n\n${i.details}${i.url?`\n\nSource: ${i.url}`:""}`;if(navigator.share){navigator.share({title:i.title,text}).catch(()=>{});}else{navigator.clipboard&&navigator.clipboard.writeText(text);share.textContent="Copied";setTimeout(()=>share.textContent="Share",1500);}}return;}
   const tag=e.target.closest("[data-tag]");
   if(tag){state.tags.add(tag.dataset.tag);render();window.scrollTo({top:0});return;}
   const remove=e.target.closest("[data-remove]");

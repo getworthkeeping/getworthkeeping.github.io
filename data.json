@@ -3,85 +3,38 @@
   "subtitle": "The essentials, retained.",
   "items": [
     {
-      "creator": "@dont_sleeep_",
-      "details": "Netflix: a bank hostage heist for a government secret, with an undercover agent inside. Complete 5 episode limited series, about 3 hours 36 minutes, based on the real 1981 Barcelona bank hostage crisis, with Money Heist actors Miguel Herrán, María Pedraza and Hovik Keuchkerian. Start this one.",
-      "id": 1,
-      "section": "Movies and Series to Watch",
+      "creator": "@themassivewords",
+      "details": "1. Game theory: Ben Polak's 24 Yale lectures, Open Yale Courses https://oyc.yale.edu/economics/econ-159?qt-course=0\n2. Cognitive biases: read Thinking, Fast and Slow.\n3. Curate what you consume: track valuable ideas every day.\n4. Why some countries are rich and others are not: read Why Nations Fail and explore Our World in Data.\n5. History of art: read The Story of Art.\n6. Statistics and probability: read How to Lie with Statistics.",
+      "id": 16,
+      "section": "Self Improvement",
+      "sharedOn": "2026-12-12",
+      "sortOrder": 0,
+      "tags": [
+        "learning",
+        "game theory",
+        "cognitive biases",
+        "statistics",
+        "books",
+        "30 days"
+      ],
+      "title": "Six topics to study for 30 days",
+      "url": "https://www.instagram.com/p/DgZ_EYfE9HQ/"
+    },
+    {
+      "creator": "@tibrapandey",
+      "details": "The habits list:\n• No porn\n• Avoid sugar\n• Drink water\n• Hit the gym\n• Dress well\n• Smell nice\n• Talk less\n• Make money\n• Avoid drama\nClosing point: consistency.",
+      "id": 14,
+      "section": "Self Improvement",
       "sharedOn": "2026-12-12",
       "sortOrder": 1,
       "tags": [
-        "Netflix",
-        "heist",
-        "limited series",
-        "Money Heist actors",
-        "based on true story"
+        "habits",
+        "gym",
+        "discipline",
+        "consistency"
       ],
-      "title": "Bank Under Siege",
-      "url": "https://www.instagram.com/reel/Dft5no1x8Jv/"
-    },
-    {
-      "creator": "@dont_sleeep_",
-      "details": "Netflix: the most wanted criminal surrenders to the FBI and will work only with one new agent. The long option: 10 seasons, 218 episodes.",
-      "id": 2,
-      "section": "Movies and Series to Watch",
-      "sharedOn": "2026-12-12",
-      "sortOrder": 2,
-      "tags": [
-        "Netflix",
-        "crime",
-        "FBI",
-        "long series"
-      ],
-      "title": "The Blacklist",
-      "url": "https://www.instagram.com/reel/Dft5no1x8Jv/"
-    },
-    {
-      "creator": "@dont_sleeep_",
-      "details": "Prime Video claim: a mastermind claims she stole the US gold reserve and the FBI cannot catch her. But in the US it is buy only, not included with Prime, and it was cancelled after 1 season of 10 episodes, so the story stops unresolved. Skip it.",
-      "id": 3,
-      "section": "Movies and Series to Watch",
-      "sharedOn": "2026-12-12",
-      "sortOrder": 3,
-      "tags": [
-        "Prime Video",
-        "heist",
-        "cancelled",
-        "skip"
-      ],
-      "title": "The Endgame (skip)",
-      "url": "https://www.instagram.com/reel/Dft5no1x8Jv/"
-    },
-    {
-      "creator": "@bingekarbhai",
-      "details": "Netflix, 6 episodes.\nCast: Robert De Niro as George Mullen, Jesse Plemons, Lizzy Caplan, Connie Britton, Joan Allen, Bill Camp, Dan Stevens, Matthew Modine, Angela Bassett.\nCreators: Eric Newman, Noah Oppenheim, Michael S. Schmidt.",
-      "id": 4,
-      "section": "Movies and Series to Watch",
-      "sharedOn": "2026-12-07",
-      "sortOrder": 4,
-      "tags": [
-        "Netflix",
-        "6 episodes",
-        "Robert De Niro"
-      ],
-      "title": "Zero Day",
-      "url": "https://www.instagram.com/reel/DgnPOLOyRj5/"
-    },
-    {
-      "creator": "@marekexplains",
-      "details": "The blind ranking, in order:\n1. Billions: nothing comes close\n2. The Big Short: he loves it, second\n3. Succession: should be top three\n4. Wall Street (1987): no reason stated\n5. Margin Call: no reason stated\n6. Boiler Room: no reason stated\n7. Enron: The Smartest Guys in the Room: no reason stated\n8. Dumb Money: he likes it, eighth\n9. Wizard of Lies: no reason stated\n10. Wolf of Wall Street: everybody has seen it",
-      "id": 5,
-      "section": "Movies and Series to Watch",
-      "sharedOn": "2026-12-07",
-      "sortOrder": 5,
-      "tags": [
-        "trading",
-        "finance",
-        "ranking",
-        "Billions",
-        "movies"
-      ],
-      "title": "Trader movies and series, blind ranked",
-      "url": "https://www.instagram.com/reel/DeND1tookyR/"
+      "title": "2027 blueprint",
+      "url": "https://www.instagram.com/reel/DgpybVVMWvU/"
     },
     {
       "creator": "@mrwalterchao",
@@ -216,38 +169,85 @@
       "url": "https://www.instagram.com/reel/DfKuPDvOghG/"
     },
     {
-      "creator": "@themassivewords",
-      "details": "1. Game theory: Ben Polak's 24 Yale lectures, Open Yale Courses https://oyc.yale.edu/economics/econ-159?qt-course=0\n2. Cognitive biases: read Thinking, Fast and Slow.\n3. Curate what you consume: track valuable ideas every day.\n4. Why some countries are rich and others are not: read Why Nations Fail and explore Our World in Data.\n5. History of art: read The Story of Art.\n6. Statistics and probability: read How to Lie with Statistics.",
-      "id": 16,
-      "section": "Self Improvement",
-      "sharedOn": "2026-12-12",
-      "sortOrder": 0,
-      "tags": [
-        "learning",
-        "game theory",
-        "cognitive biases",
-        "statistics",
-        "books",
-        "30 days"
-      ],
-      "title": "Six topics to study for 30 days",
-      "url": "https://www.instagram.com/p/DgZ_EYfE9HQ/"
-    },
-    {
-      "creator": "@tibrapandey",
-      "details": "The habits list:\n• No porn\n• Avoid sugar\n• Drink water\n• Hit the gym\n• Dress well\n• Smell nice\n• Talk less\n• Make money\n• Avoid drama\nClosing point: consistency.",
-      "id": 14,
-      "section": "Self Improvement",
+      "creator": "@dont_sleeep_",
+      "details": "Netflix: a bank hostage heist for a government secret, with an undercover agent inside. Complete 5 episode limited series, about 3 hours 36 minutes, based on the real 1981 Barcelona bank hostage crisis, with Money Heist actors Miguel Herrán, María Pedraza and Hovik Keuchkerian. Start this one.",
+      "id": 1,
+      "section": "Movies and Series to Watch",
       "sharedOn": "2026-12-12",
       "sortOrder": 1,
       "tags": [
-        "habits",
-        "gym",
-        "discipline",
-        "consistency"
+        "Netflix",
+        "heist",
+        "limited series",
+        "Money Heist actors",
+        "based on true story"
       ],
-      "title": "2027 blueprint",
-      "url": "https://www.instagram.com/reel/DgpybVVMWvU/"
+      "title": "Bank Under Siege",
+      "url": "https://www.instagram.com/reel/Dft5no1x8Jv/"
+    },
+    {
+      "creator": "@dont_sleeep_",
+      "details": "Netflix: the most wanted criminal surrenders to the FBI and will work only with one new agent. The long option: 10 seasons, 218 episodes.",
+      "id": 2,
+      "section": "Movies and Series to Watch",
+      "sharedOn": "2026-12-12",
+      "sortOrder": 2,
+      "tags": [
+        "Netflix",
+        "crime",
+        "FBI",
+        "long series"
+      ],
+      "title": "The Blacklist",
+      "url": "https://www.instagram.com/reel/Dft5no1x8Jv/"
+    },
+    {
+      "creator": "@dont_sleeep_",
+      "details": "Prime Video claim: a mastermind claims she stole the US gold reserve and the FBI cannot catch her. But in the US it is buy only, not included with Prime, and it was cancelled after 1 season of 10 episodes, so the story stops unresolved. Skip it.",
+      "id": 3,
+      "section": "Movies and Series to Watch",
+      "sharedOn": "2026-12-12",
+      "sortOrder": 3,
+      "tags": [
+        "Prime Video",
+        "heist",
+        "cancelled",
+        "skip"
+      ],
+      "title": "The Endgame (skip)",
+      "url": "https://www.instagram.com/reel/Dft5no1x8Jv/"
+    },
+    {
+      "creator": "@bingekarbhai",
+      "details": "Netflix, 6 episodes.\nCast: Robert De Niro as George Mullen, Jesse Plemons, Lizzy Caplan, Connie Britton, Joan Allen, Bill Camp, Dan Stevens, Matthew Modine, Angela Bassett.\nCreators: Eric Newman, Noah Oppenheim, Michael S. Schmidt.",
+      "id": 4,
+      "section": "Movies and Series to Watch",
+      "sharedOn": "2026-12-07",
+      "sortOrder": 4,
+      "tags": [
+        "Netflix",
+        "6 episodes",
+        "Robert De Niro"
+      ],
+      "title": "Zero Day",
+      "url": "https://www.instagram.com/reel/DgnPOLOyRj5/"
+    },
+    {
+      "creator": "@marekexplains",
+      "details": "The blind ranking, in order:\n1. Billions: nothing comes close\n2. The Big Short: he loves it, second\n3. Succession: should be top three\n4. Wall Street (1987): no reason stated\n5. Margin Call: no reason stated\n6. Boiler Room: no reason stated\n7. Enron: The Smartest Guys in the Room: no reason stated\n8. Dumb Money: he likes it, eighth\n9. Wizard of Lies: no reason stated\n10. Wolf of Wall Street: everybody has seen it",
+      "id": 5,
+      "section": "Movies and Series to Watch",
+      "sharedOn": "2026-12-07",
+      "sortOrder": 5,
+      "tags": [
+        "trading",
+        "finance",
+        "ranking",
+        "Billions",
+        "movies"
+      ],
+      "title": "Trader movies and series, blind ranked",
+      "url": "https://www.instagram.com/reel/DeND1tookyR/"
     },
     {
       "creator": "@mindtrail69",

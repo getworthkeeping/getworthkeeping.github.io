@@ -36,7 +36,7 @@ function renderSelected(){
 }
 function render(){
   const items=visibleItems();
-  $("meta").textContent=`${state.items.length} items · ${new Set(state.items.map(i=>i.section)).size} sections`;
+  $("meta").textContent=`${state.items.length} items · ${new Set(state.items.map(i=>i.section)).size} chapters`;
   if(!items.length){$("content").innerHTML='<p class="empty">Nothing matches.</p>';renderSelected();return;}
   const groups=new Map();
   items.forEach(i=>{if(!groups.has(i.section))groups.set(i.section,[]);groups.get(i.section).push(i);});

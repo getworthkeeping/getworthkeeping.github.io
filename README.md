@@ -8,7 +8,7 @@ Static site for GitHub Pages. No build step, no database.
 
 - `index.html`: page structure
 - `styles.css`: premium editorial design, light and dark, mobile first
-- `app.js`: search, filters, collapsible sections, rendering
+- `app.js`: search, filters, collapsible chapters, rendering
 - `data.json`: all content. This is the only file to edit for new reels.
 - `favicon.svg`: gold ring on black
 

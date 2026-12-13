@@ -98,7 +98,7 @@ mark.report-hit.current{outline:2px solid var(--ink)}
 /* bottom search mobile */
 @media(max-width:760px){
  body{padding-bottom:92px}
- .toolbar{transition:none;will-change:bottom;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));top:auto;z-index:40;padding:8px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(18px);box-shadow:var(--shadow)}
+ .toolbar{transition:none;will-change:bottom;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));top:auto;z-index:40;padding:8px;border:1px solid var(--line);border-radius:999px;background:var(--surface);box-shadow:var(--shadow)}
  .toolbar .search input{min-height:46px;border:0;background:transparent}
  #filterBtn,#reportNext{border-radius:999px;min-width:52px;padding:0 14px}
 }

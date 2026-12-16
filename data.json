@@ -87,6 +87,26 @@
       "url": "https://www.instagram.com/reel/DgkFwNJIgee/"
     },
     {
+      "creator": "@jam.with.ai",
+      "details": "The 10 videos, in order, with direct links (no comment funnel):\n1. Python for AI, Dave Ebbelaar: Python for AI - Full Beginner Course https://www.youtube.com/watch?v=ygXn5nV5qFc\n2. FastAPI, Corey Schafer: Python FastAPI Tutorial (Part 1) https://www.youtube.com/watch?v=7AMjmCTumuo\n3. AI engineering concepts, Jam with AI: 21 most important concepts https://youtube.openinapp.link/watch?v=kgCrUtTO3sQ&pp=ugUEEgJlbg%3D%3D\n4. AI agents, Marina Wyss: AI Agents in 38 Minutes https://www.youtube.com/watch?v=sNvuH-iTi4c\n5. LangGraph, freeCodeCamp: LangGraph Complete Course for Beginners https://www.youtube.com/watch?v=jGg_1h0qzaM&pp=0gcJCTUMAYcqIYzv\n6. Agent memory, Jam with AI: 7 Types Explained in 12 Minutes https://www.youtube.com/watch?v=bK1clrG-boc\n7. MCP, codebasics: Model Context Protocol Clearly Explained https://www.youtube.com/watch?v=tzrwxLNHtRY\n8. Production AI agents, Jam with AI: How a Production AI Agent System Actually Works https://www.youtube.com/watch?v=sKzL0wSN9vQ\n9. AI system design, Jam with AI: 7 Patterns Explained in 17 Minutes https://www.youtube.com/watch?v=0jCss9xfOiw\n10. LLM fine tuning, freeCodeCamp: LLM Fine-Tuning Course https://www.youtube.com/watch?v=CcrC5zSv1iA",
+      "id": 18,
+      "section": "AI and Tech Tools",
+      "sharedOn": "2026-12-16",
+      "sortOrder": 0,
+      "tags": [
+        "AI engineering",
+        "roadmap",
+        "Python",
+        "FastAPI",
+        "agents",
+        "LangGraph",
+        "MCP",
+        "system design"
+      ],
+      "title": "AI engineering roadmap: 10 videos",
+      "url": "https://www.instagram.com/reel/DgQJXQWAuby/"
+    },
+    {
       "creator": "@talkprowithaman",
       "details": "The caption had no links, just a comment \"FREE\" funnel. These are the direct official links:\n• Agentic AI Explained: https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-39+V1\n• AI for All: https://www.nvidia.com/en-us/training/academy/course-detail/?id=course%3A15139849\n• Securing Agents with NemoClaw and OpenShell: https://cdn.dli.learn.nvidia.com/course-static/e9b9dbe21bcf18d8996d9f13a1e63a32e65ccd2c/web/nemoclaw/index.html\n• Free course catalog: https://www.nvidia.com/en-us/training/academy/find-training/?price=free",
       "id": 9,

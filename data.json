@@ -53,12 +53,29 @@
       "url": "https://www.instagram.com/reel/DgpybVVMWvU/"
     },
     {
+      "creator": "@legal.law_firm",
+      "details": "Confidence: practice every day.\nDiscipline: execute every day.\nConsistency: improve every day.\nTrading is a marathon, not a sprint.",
+      "id": 21,
+      "section": "Money",
+      "sharedOn": "2026-12-18",
+      "sortOrder": 0,
+      "tags": [
+        "trading",
+        "mindset",
+        "confidence",
+        "discipline",
+        "consistency"
+      ],
+      "title": "Trading is a marathon, not a sprint",
+      "url": "https://www.instagram.com/reel/C1uPERKSyo-/"
+    },
+    {
       "creator": "@mrwalterchao",
       "details": "Split monthly income like this:\n• 55% essentials\n• 5% guilt-free spending\n• 10% debt (invest it if you are debt-free)\n• 15% short-term goals\n• 15% long-term investing\nOn $5,000 a month that is $2,750 / $250 / $500 / $750 / $750.",
       "id": 6,
       "section": "Money",
       "sharedOn": "2026-12-10",
-      "sortOrder": 1,
+      "sortOrder": 2,
       "tags": [
         "budgeting",
         "income",
@@ -74,7 +91,7 @@
       "id": 7,
       "section": "Money",
       "sharedOn": "2026-11-29",
-      "sortOrder": 2,
+      "sortOrder": 3,
       "tags": [
         "gold",
         "forecast",

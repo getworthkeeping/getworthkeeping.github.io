@@ -3,12 +3,29 @@
   "subtitle": "The essentials, retained.",
   "items": [
     {
+      "creator": "@tonykartier",
+      "details": "1. 50/10 rule: work intensely 50 minutes, break 10 minutes, repeat.\n2. 2-minute rule: if a task takes under 2 minutes, do it now.\n3. 90-minute focus session: focus 90 minutes, then break 15 to 30 minutes.\n4. 20-20-20 rule: every 20 minutes, look at something 20 feet away for 20 seconds to reduce eye strain.\n5. 5-minute rule: if a task takes 5 minutes or less, do it now.\n6. 2-hour time blocking: allocate 2-hour blocks to specific tasks and minimize interruptions.\n7. 80/20 rule: find the 20% of tasks behind 80% of results and prioritize them.\n8. 10/10/10 rule: judge a decision by its consequences in 10 minutes, 10 months, and 10 years.\n9. 4 Ds: do it (under 2 minutes), defer it, delegate it, or delete it.",
+      "id": 22,
+      "section": "Self Improvement",
+      "sharedOn": "2026-12-18",
+      "sortOrder": 0,
+      "tags": [
+        "productivity",
+        "focus",
+        "time management",
+        "Pareto",
+        "deep work"
+      ],
+      "title": "9 productivity methods",
+      "url": "https://www.instagram.com/reel/C14V0wutZzd/"
+    },
+    {
       "creator": "@aleena_rais_insta",
       "details": "13 ways to wish happy birthday:\n1. Cheers to your personal new year!\n2. May your cake be sweet and life sweeter!\n3. Cheers to another trip around the sun!\n4. Cheers to your life's annual milestone!\n5. Another 365-day journey begins, enjoy!\n6. Happiest of days to you!\n7. May your birthday be as amazing as you are!\n8. Here's to another year of you!\n9. May today be filled with sunshine and smiles!\n10. Wishing you a day of bliss!\n11. Celebrate your day to the fullest!\n12. Toast to another year of blessings!\n13. Wishing you a memorable birthday!",
       "id": 20,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 0,
+      "sortOrder": 1,
       "tags": [
         "birthday wishes",
         "English phrases",
@@ -24,7 +41,7 @@
       "id": 16,
       "section": "Self Improvement",
       "sharedOn": "2026-12-12",
-      "sortOrder": 1,
+      "sortOrder": 2,
       "tags": [
         "learning",
         "game theory",
@@ -42,7 +59,7 @@
       "id": 14,
       "section": "Self Improvement",
       "sharedOn": "2026-12-12",
-      "sortOrder": 2,
+      "sortOrder": 3,
       "tags": [
         "habits",
         "gym",

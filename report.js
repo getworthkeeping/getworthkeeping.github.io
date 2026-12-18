@@ -1,5 +1,55 @@
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const linkify=t=>esc(t).replace(/(https?:\/\/[^\s)]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');
+
+function formatDetails(text){
+  let raw=String(text??"").trim();
+  // Split inline numbered lists onto their own lines, per line only,
+  // and only when the numbers form a real sequence (1,2,3 or 10,9,8)
+  raw=raw.split("\n").map(line=>{
+    const marks=[...line.matchAll(/(?:^|\s)(\d{1,2})[.)]\s+(?=[A-Z(])/g)];
+    if(marks.length<2)return line;
+    const nums=marks.map(m=>Number(m[1]));
+    const seq=nums.every((n,i)=>i===0||n===nums[i-1]+1||n===nums[i-1]-1);
+    if(!seq)return line;
+    return line.replace(/\s+(?=\d{1,2}[.)]\s+[A-Z(])/g,"\n");
+  }).join("\n");
+  const lines=raw.split(/\n+/).map(s=>s.trim()).filter(Boolean);
+  let html="",list=null;
+  const closeList=()=>{if(list){html+=list==="ol"?"</ol>":"</ul>";list=null;}};
+  const inline=s=>{
+    let t=esc(s);
+    t=t.replace(/(https?:\/\/[^\s)]+)/g,(u)=>`<a href="${u}" target="_blank" rel="noopener">${/youtube|youtu\.be/.test(u)?"Watch":"Open link"} ↗</a>`);
+    // Bold a short leading label: "Daily wear: ..." / "Ignore: ..."
+    t=t.replace(/^([^:<]{2,48}):\s+/,(m,label)=>{
+      if(/[.!?]/.test(label))return m;
+      return `<strong>${label}:</strong> `;
+    });
+    return t;
+  };
+  for(const line of lines){
+    const num=line.match(/^(\d{1,2})[.)]\s+(.*)$/);
+    const bul=line.match(/^[-•]\s+(.*)$/);
+    if(num){if(list!=="ol"){closeList();html+='<ol class="d-list">';list="ol";}html+=`<li value="${num[1]}">${inline(num[2])}</li>`;continue;}
+    if(bul){if(list!=="ul"){closeList();html+='<ul class="d-list">';list="ul";}html+=`<li>${inline(bul[1])}</li>`;continue;}
+    closeList();
+    if(line.length<=64&&/:$/.test(line)){html+=`<h4 class="d-head">${esc(line.replace(/:$/,""))}</h4>`;continue;}
+    // Long paragraphs: break into readable chunks of about 2 sentences
+    if(line.length>430){
+      const sentences=line.match(/[^.!?]+[.!?]+["']?\s*/g)||[line];
+      let chunk="";
+      for(const s of sentences){
+        chunk+=s;
+        if(chunk.length>300){html+=`<p>${inline(chunk.trim())}</p>`;chunk="";}
+      }
+      if(chunk.trim())html+=`<p>${inline(chunk.trim())}</p>`;
+    }else{
+      html+=`<p>${inline(line)}</p>`;
+    }
+  }
+  closeList();
+  return html;
+}
+
 const SYNTH={
 "Self Improvement":"The centre of the collection. Become consistent first: body, mind, appearance, speech, money, and drama are treated as one system, then keep learning the mental models underneath it, game theory, biases, consumption, nations, art, and statistics.",
 "Money":"Money is handled as allocation, not income alone. Split every inflow before spending, protect the long term share, and treat forecasts as forecasts, never facts.",
@@ -19,7 +69,7 @@ fetch("data.json").then(r=>r.json()).then(data=>{
  <p>The through line is consistency with verification. Habits repeat daily, money splits every paycheck, learning runs thirty days, forecasts get fact checked, links go to official sources, and unfinished series get skipped. Keep what is complete, useful, and true enough to act on.</p></section>
  ${chapters.map((ch,idx)=>{const list=items.filter(i=>i.section===ch);return `<section class="section report-section"><button class="section-head" data-report-section="${esc(ch)}" aria-expanded="false"><span class="section-num">${String(idx+1).padStart(2,"0")}</span><span class="section-title">${esc(ch)}</span><span class="section-count">${list.length} items</span><span class="section-toggle" aria-hidden="true">+</span></button><div class="report-body" hidden>
  <p class="report-synth">${esc(SYNTH[ch]||"New chapter, kept because it earned its place.")}</p>
- ${list.map(i=>`<article class="report-item"><h3>${esc(i.title)}</h3><div class="details">${linkify(i.details)}</div><div class="tags">${(i.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div></article>`).join("")}
+ ${list.map(i=>`<article class="report-item"><h3>${esc(i.title)}</h3><div class="details">${formatDetails(i.details)}</div><div class="tags">${(i.tags||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div></article>`).join("")}
  </div></section>`}).join("")}
  <section class="section report-section"><button class="section-head" data-report-section="closing" aria-expanded="false"><span class="section-num">∞</span><span class="section-title">What it all asks of you</span><span class="section-toggle" aria-hidden="true">+</span></button><div class="report-body" hidden>
  <p class="report-synth">Do the daily things, split the money, learn the models, verify the claim, finish what you start, and keep only what still deserves keeping. ${tags.length} tags, ${items.length} essentials, one standard: retained because it helps.</p></div></section>`;

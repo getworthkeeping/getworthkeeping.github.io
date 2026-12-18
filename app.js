@@ -4,6 +4,56 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 function linkify(text){
   return esc(text).replace(/(https?:\/\/[^\s)]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');
 }
+
+function formatDetails(text){
+  let raw=String(text??"").trim();
+  // Split inline numbered lists onto their own lines, per line only,
+  // and only when the numbers form a real sequence (1,2,3 or 10,9,8)
+  raw=raw.split("\n").map(line=>{
+    const marks=[...line.matchAll(/(?:^|\s)(\d{1,2})[.)]\s+(?=[A-Z(])/g)];
+    if(marks.length<2)return line;
+    const nums=marks.map(m=>Number(m[1]));
+    const seq=nums.every((n,i)=>i===0||n===nums[i-1]+1||n===nums[i-1]-1);
+    if(!seq)return line;
+    return line.replace(/\s+(?=\d{1,2}[.)]\s+[A-Z(])/g,"\n");
+  }).join("\n");
+  const lines=raw.split(/\n+/).map(s=>s.trim()).filter(Boolean);
+  let html="",list=null;
+  const closeList=()=>{if(list){html+=list==="ol"?"</ol>":"</ul>";list=null;}};
+  const inline=s=>{
+    let t=esc(s);
+    t=t.replace(/(https?:\/\/[^\s)]+)/g,(u)=>`<a href="${u}" target="_blank" rel="noopener">${/youtube|youtu\.be/.test(u)?"Watch":"Open link"} ↗</a>`);
+    // Bold a short leading label: "Daily wear: ..." / "Ignore: ..."
+    t=t.replace(/^([^:<]{2,48}):\s+/,(m,label)=>{
+      if(/[.!?]/.test(label))return m;
+      return `<strong>${label}:</strong> `;
+    });
+    return t;
+  };
+  for(const line of lines){
+    const num=line.match(/^(\d{1,2})[.)]\s+(.*)$/);
+    const bul=line.match(/^[-•]\s+(.*)$/);
+    if(num){if(list!=="ol"){closeList();html+='<ol class="d-list">';list="ol";}html+=`<li value="${num[1]}">${inline(num[2])}</li>`;continue;}
+    if(bul){if(list!=="ul"){closeList();html+='<ul class="d-list">';list="ul";}html+=`<li>${inline(bul[1])}</li>`;continue;}
+    closeList();
+    if(line.length<=64&&/:$/.test(line)){html+=`<h4 class="d-head">${esc(line.replace(/:$/,""))}</h4>`;continue;}
+    // Long paragraphs: break into readable chunks of about 2 sentences
+    if(line.length>430){
+      const sentences=line.match(/[^.!?]+[.!?]+["']?\s*/g)||[line];
+      let chunk="";
+      for(const s of sentences){
+        chunk+=s;
+        if(chunk.length>300){html+=`<p>${inline(chunk.trim())}</p>`;chunk="";}
+      }
+      if(chunk.trim())html+=`<p>${inline(chunk.trim())}</p>`;
+    }else{
+      html+=`<p>${inline(line)}</p>`;
+    }
+  }
+  closeList();
+  return html;
+}
+
 function counts(key){
   const m=new Map();
   state.items.forEach(i=>{
@@ -38,7 +88,7 @@ function render(){
   const items=visibleItems();
   $("meta").textContent=`${state.items.length} items · ${new Set(state.items.map(i=>i.section)).size} chapters`;
   if(!items.length){$("content").innerHTML='<p class="empty">Nothing matches.</p>';renderSelected();return;}
-  if(state.recent){const list=items.slice().sort((a,b)=>String(b.sharedOn||"").localeCompare(String(a.sharedOn||"")));$("content").innerHTML=`<section class="section"><div class="section-head"><span class="section-num">00</span><span class="section-title">Recently added</span><span class="section-count">${list.length} items</span></div><div class="cards">${list.map(i=>`<article class="card"><h3>${esc(i.title)}</h3><div class="details">${linkify(i.details)}</div><div class="tags">${(i.tags||[]).map(t=>`<button class="tag" data-tag="${esc(t)}">${esc(t)}</button>`).join("")}</div><div class="source"><span>${esc(i.section)}</span><span>${esc(i.sharedOn||"")}</span>${i.creator?`<span>${esc(i.creator)}</span>`:""}${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">Source</a>`:""}</div></article>`).join("")}</div></section>`;renderSelected();return;}
+  if(state.recent){const list=items.slice().sort((a,b)=>String(b.sharedOn||"").localeCompare(String(a.sharedOn||"")));$("content").innerHTML=`<section class="section"><div class="section-head"><span class="section-num">00</span><span class="section-title">Recently added</span><span class="section-count">${list.length} items</span></div><div class="cards">${list.map(i=>`<article class="card"><h3>${esc(i.title)}</h3><div class="details">${formatDetails(i.details)}</div><div class="tags">${(i.tags||[]).map(t=>`<button class="tag" data-tag="${esc(t)}">${esc(t)}</button>`).join("")}</div><div class="source"><span>${esc(i.section)}</span><span>${esc(i.sharedOn||"")}</span>${i.creator?`<span>${esc(i.creator)}</span>`:""}${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">Source</a>`:""}</div></article>`).join("")}</div></section>`;renderSelected();return;}
   const groups=new Map();
   items.forEach(i=>{if(!groups.has(i.section))groups.set(i.section,[]);groups.get(i.section).push(i);});
   // Preserve first-appearance section order from data.json, sort within section.
@@ -49,7 +99,7 @@ function render(){
     const cards=collapsed?"":`<div class="cards">${list.map(i=>`
       <article class="card">
         <h3>${esc(i.title)}</h3>
-        <div class="details">${linkify(i.details)}</div>
+        <div class="details">${formatDetails(i.details)}</div>
         <div class="tags">${(i.tags||[]).map(t=>`<button class="tag" data-tag="${esc(t)}">${esc(t)}</button>`).join("")}</div>
         <div class="source">
           <span>${esc(i.sharedOn||"")}</span>

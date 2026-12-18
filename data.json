@@ -373,12 +373,28 @@
       "url": "https://www.instagram.com/p/DgNgnHQN0V8/"
     },
     {
+      "creator": "@williamandcowealth",
+      "details": "Every interview starts with the most underrated question: tell me about yourself. Most people answer the exact same way: my name is this, I studied here, I am from this city, I have this many years of experience. That is not an introduction, that is a CV read out loud, and the interviewer already has your CV. He does not need you to narrate it back to him.\nThis question is not a formality, it is the first test, and most people fail it before the interview even started.\nA great answer tells a story, not your life story, one specific story. It explains who you are, what you are good at, and why you are sitting in that chair.\nExample: I have spent the last three years building sales teams from scratch at early stage startups. I have made every mistake possible, learned what actually moves the numbers, and now I want to bring that to a company ready to scale. That is why I applied here.\n60 seconds. No hometown, no college name unless it is relevant. Just clarity, confidence, and a reason you belong in that room. The first 30 seconds set the tone for everything that follows. Own them.",
+      "id": 42,
+      "section": "Jobs and Career",
+      "sharedOn": "2026-12-18",
+      "sortOrder": 0,
+      "tags": [
+        "interview",
+        "introduction",
+        "storytelling",
+        "jobs"
+      ],
+      "title": "Tell me about yourself: tell one story",
+      "url": "https://www.instagram.com/reel/DbdLqj1R97j/"
+    },
+    {
       "creator": "Elite Recruiter (Deepali Vyas)",
       "details": "Ten 2027 career predictions from a recruiter. These are predictions, and the statistics are as claimed in the reel, not independently verified here.\n1. Four-day week through the back door: not company-wide policy, but a perk for people companies cannot afford to lose, because merit budgets are flat (claimed 3.2% for 2027). Move: in a comp conversation ask for time too, such as a compressed week or no-meeting Friday.\n2. The job application dies: bots applying to bots, claimed LinkedIn applications up 45% in a year and 18 to 22% of postings not actively filled. Cold applications become near worthless, hiring shifts to referrals and inbound. Move: flip search to 80% relationships, 20% applications.\n3. In-person interviews return: deepfake candidates push final rounds back into the room. Move: be easy to verify, a LinkedIn history that adds up, real people who vouch for you, content where people can see and hear you.\n4. Your next direct report is an AI agent: managers measured on what humans plus agents produce, job descriptions listing agents managed. Move: build one agent workflow this quarter and explain it in one sentence, problem, what the agent does, result.\n5. Entry level returns as apprenticeship: entry postings down (claimed about 30%), smart companies rebuild junior roles around AI as paid earn-while-you-learn paths.\n6. Grey hair becomes a premium: judgement about which AI draft is wrong, which client will walk, which decision blows up. Experience plus AI fluency is the valuable combination, fractional and portfolio careers for seasoned professionals.\n7. Side hustle goes standard: the W2 plus one. Move: start one advisory client, paid project, or board seat while you still have a paycheck.\n8. Pay secrecy dies: pay transparency laws spread, negotiation shifts from salary to level and band. Move: before accepting, ask what level this is and what the band is, benchmark against the market.\n9. 2027 is the year of the mover: quits and openings rising (as claimed), people move quietly through relationships. Move: decide stay or move, then position either way. Staying is fine, staying because invisible is not.\n10. The white collar creator takes off: professionals who show expertise on camera, LinkedIn, or a newsletter. Move: pick the problem you solve, not your job title; post once a week on one platform; 60-second phone videos, no script; stay consistent 90 days.\nCore claim: in 2027 the people who get chosen are seen, trusted, and verified, not the ones with the best resume.\nNote: she says last year she made 8 predictions, 3 right, 2 playing out, 2 wrong, which accounts for 7 of 8. The reel ends with comment funnels for a report and paid challenges; no need to go through them, the full list is above.",
       "id": 19,
       "section": "Jobs and Career",
       "sharedOn": "2026-12-17",
-      "sortOrder": 0,
+      "sortOrder": 1,
       "tags": [
         "2027 predictions",
         "career",
@@ -398,7 +414,7 @@
       "id": 8,
       "section": "Jobs and Career",
       "sharedOn": "2026-12-12",
-      "sortOrder": 1,
+      "sortOrder": 2,
       "tags": [
         "jobs",
         "cold email",

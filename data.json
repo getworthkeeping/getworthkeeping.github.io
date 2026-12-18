@@ -3,12 +3,28 @@
   "subtitle": "The essentials, retained.",
   "items": [
     {
+      "creator": "@femalehustleclub",
+      "details": "1. Instead of \"I like it\", say \"It's pleasant.\"\n2. Instead of \"Goodbye\", say \"See you.\"\n3. Instead of \"You first\", say \"After you.\"\n4. Instead of \"You're welcome\", say \"My pleasure.\"\n5. Instead of \"Tell me\", say \"I'm listening.\"\n6. Instead of \"Shut up\", say \"Be quiet.\"\n7. Instead of \"I don't know\", say \"Let me find out.\"\n8. Instead of \"I'm sorry\", say \"Apologies accepted.\" Note: this one does not mean the same thing. Apologies accepted is what you say after someone else apologizes to you.\n9. Instead of \"I think\", say \"I believe.\"\n10. Instead of \"I can't do it\", say \"I'll give it my best shot.\"",
+      "id": 24,
+      "section": "Self Improvement",
+      "sharedOn": "2026-12-18",
+      "sortOrder": 0,
+      "tags": [
+        "communication",
+        "confidence",
+        "speaking",
+        "phrases"
+      ],
+      "title": "How to speak like an alpha: 10 phrase swaps",
+      "url": "https://www.instagram.com/reel/C84g5AtI5-x/"
+    },
+    {
       "creator": "@tonykartier",
       "details": "1. 50/10 rule: work intensely 50 minutes, break 10 minutes, repeat.\n2. 2-minute rule: if a task takes under 2 minutes, do it now.\n3. 90-minute focus session: focus 90 minutes, then break 15 to 30 minutes.\n4. 20-20-20 rule: every 20 minutes, look at something 20 feet away for 20 seconds to reduce eye strain.\n5. 5-minute rule: if a task takes 5 minutes or less, do it now.\n6. 2-hour time blocking: allocate 2-hour blocks to specific tasks and minimize interruptions.\n7. 80/20 rule: find the 20% of tasks behind 80% of results and prioritize them.\n8. 10/10/10 rule: judge a decision by its consequences in 10 minutes, 10 months, and 10 years.\n9. 4 Ds: do it (under 2 minutes), defer it, delegate it, or delete it.",
       "id": 22,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 0,
+      "sortOrder": 1,
       "tags": [
         "productivity",
         "focus",
@@ -25,7 +41,7 @@
       "id": 20,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 1,
+      "sortOrder": 2,
       "tags": [
         "birthday wishes",
         "English phrases",
@@ -41,7 +57,7 @@
       "id": 16,
       "section": "Self Improvement",
       "sharedOn": "2026-12-12",
-      "sortOrder": 2,
+      "sortOrder": 3,
       "tags": [
         "learning",
         "game theory",
@@ -59,7 +75,7 @@
       "id": 14,
       "section": "Self Improvement",
       "sharedOn": "2026-12-12",
-      "sortOrder": 3,
+      "sortOrder": 4,
       "tags": [
         "habits",
         "gym",

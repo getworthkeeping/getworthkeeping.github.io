@@ -3,12 +3,29 @@
   "subtitle": "The essentials, retained.",
   "items": [
     {
+      "creator": "@harshdoingthingss",
+      "details": "A rapid list of psychology, philosophy, business, and spirituality concepts to explore:\n1. Stoicism\n2. Ikigai: a reason for being, the thing that gets you up in the morning.\n3. Dopamine detox\n4. Flow state\n5. Law of attraction\n6. Shadow work\n7. Imposter syndrome\n8. Pareto principle, 80/20 effort and outcomes\n9. Compound interest\n10. Sunk cost fallacy\n11. Dunning-Kruger effect, confidence versus competence\n12. Art of persuasion\n13. Minimalism: living a simple life with fewer but carefully selected things, to gain more clarity on what truly matters.\n14. Power of leverage\n15. Butterfly effect\nThe reel names the concepts with graphics, it does not explain each one in depth.",
+      "id": 47,
+      "section": "Self Improvement",
+      "sharedOn": "2026-12-18",
+      "sortOrder": 0,
+      "tags": [
+        "psychology",
+        "philosophy",
+        "concepts",
+        "stoicism",
+        "ikigai"
+      ],
+      "title": "15 concepts that challenge how you think",
+      "url": "https://www.instagram.com/reel/DdUCUkUys-S/"
+    },
+    {
       "creator": "@thehonestvaidh",
       "details": "Easily explained notes from Raj Shamani x Dr. Sahar Yousef, Train Your Brain Like Top 1%, part 1:\n1. Billionaire's brain: crazy beliefs. Your brain is designed to look for data that confirms your beliefs. No limits, anything is possible, always lucky. DMN, Default Mode Network, is the brain's storyteller and needs activation. It influences other brain areas related to attention. Write your own story down, not the real world one. Plan, set up goals, change habits. Daily habit, feel it while writing. It activates in rest mode, past and future, planning, strong belief. Always think dream life, financially free, billionaire, live examples around you.\n2. Multitasking is a myth. You cannot run two things at 100% each. One brain, one attention system. Dr. Yousef proved it live: write I am a great multitasker and count 1 to 20. Sequentially 17 seconds, together letter number letter 41 seconds.\n3. Cutting a habit is more difficult than making one. Every craving and behaviour is connected. More repeat, more stronger.\nPart 2 was promised in the reel.",
       "id": 46,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 0,
+      "sortOrder": 1,
       "tags": [
         "brain",
         "DMN",
@@ -26,7 +43,7 @@
       "id": 45,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 1,
+      "sortOrder": 2,
       "tags": [
         "athletes",
         "mindset",
@@ -44,7 +61,7 @@
       "id": 44,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 2,
+      "sortOrder": 3,
       "tags": [
         "fashion",
         "outfits",
@@ -61,7 +78,7 @@
       "id": 43,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 3,
+      "sortOrder": 4,
       "tags": [
         "Jim Rohn",
         "why",
@@ -78,7 +95,7 @@
       "id": 41,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 4,
+      "sortOrder": 5,
       "tags": [
         "mental strength",
         "mindset",
@@ -95,7 +112,7 @@
       "id": 39,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 5,
+      "sortOrder": 6,
       "tags": [
         "perfumes",
         "fragrances",
@@ -111,7 +128,7 @@
       "id": 38,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 6,
+      "sortOrder": 7,
       "tags": [
         "music",
         "funk",
@@ -129,7 +146,7 @@
       "id": 37,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 7,
+      "sortOrder": 8,
       "tags": [
         "street smarts",
         "human nature",
@@ -146,7 +163,7 @@
       "id": 36,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 8,
+      "sortOrder": 9,
       "tags": [
         "laws",
         "mental models",
@@ -163,7 +180,7 @@
       "id": 35,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 9,
+      "sortOrder": 10,
       "tags": [
         "perfumes",
         "mafia boss",
@@ -181,7 +198,7 @@
       "id": 34,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 10,
+      "sortOrder": 11,
       "tags": [
         "people",
         "trust",
@@ -198,7 +215,7 @@
       "id": 33,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 11,
+      "sortOrder": 12,
       "tags": [
         "psychology",
         "persuasion",
@@ -215,7 +232,7 @@
       "id": 30,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 12,
+      "sortOrder": 13,
       "tags": [
         "perfume",
         "fragrance",
@@ -233,7 +250,7 @@
       "id": 29,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 13,
+      "sortOrder": 14,
       "tags": [
         "perfume",
         "fragrance",
@@ -250,7 +267,7 @@
       "id": 28,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 14,
+      "sortOrder": 15,
       "tags": [
         "success",
         "decisions",
@@ -266,7 +283,7 @@
       "id": 24,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 15,
+      "sortOrder": 16,
       "tags": [
         "communication",
         "confidence",
@@ -282,7 +299,7 @@
       "id": 22,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 16,
+      "sortOrder": 17,
       "tags": [
         "productivity",
         "focus",
@@ -299,7 +316,7 @@
       "id": 20,
       "section": "Self Improvement",
       "sharedOn": "2026-12-18",
-      "sortOrder": 17,
+      "sortOrder": 18,
       "tags": [
         "birthday wishes",
         "English phrases",
@@ -315,7 +332,7 @@
       "id": 16,
       "section": "Self Improvement",
       "sharedOn": "2026-12-12",
-      "sortOrder": 18,
+      "sortOrder": 19,
       "tags": [
         "learning",
         "game theory",
@@ -333,7 +350,7 @@
       "id": 14,
       "section": "Self Improvement",
       "sharedOn": "2026-12-12",
-      "sortOrder": 19,
+      "sortOrder": 20,
       "tags": [
         "habits",
         "gym",

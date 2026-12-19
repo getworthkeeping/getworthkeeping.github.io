@@ -3,12 +3,29 @@
  "subtitle": "The essentials, retained.",
  "items": [
   {
+   "creator": "@annagillanii",
+   "details": "Agar bura lag raha hai: music suno\nAgar overthink kar rahe ho: diary likho\nAgar low feel kar rahe ho: workout karo\nAgar confused ho: meditation karo\nAgar lag raha hai tum haar rahe ho: upar wale ke samne surrender kar lo",
+   "id": 71,
+   "section": "Self Improvement",
+   "sharedOn": "2026-12-19",
+   "sortOrder": 0,
+   "tags": [
+    "mindset",
+    "overthinking",
+    "coping",
+    "meditation",
+    "workout"
+   ],
+   "title": "Feeling bad, overthinking, low, confused: 5 fixes",
+   "url": "https://www.instagram.com/reel/DhGHqsnx3vU/"
+  },
+  {
    "creator": "@learn_spanish_with_music",
    "details": "Spanish swears, no filter:\n1. Fuck you: vete a la verga\n2. Go fuck yourself: chinga tu madre\n3. Shut the fuck up: cállate la puta boca\n4. Don't give a fuck: me vale verga\n5. Kiss my ass: bésame el culo\n6. Suck my dick: chúpamela\n7. Son of a bitch: hijo de puta\n8. Piece of shit: pedazo de mierda\n9. Motherfucker: hijo de la chingada",
    "id": 70,
    "section": "Self Improvement",
    "sharedOn": "2026-12-19",
-   "sortOrder": 0,
+   "sortOrder": 1,
    "tags": [
     "spanish",
     "language",
@@ -24,7 +41,7 @@
    "id": 69,
    "section": "Self Improvement",
    "sharedOn": "2026-12-19",
-   "sortOrder": 1,
+   "sortOrder": 2,
    "tags": [
     "spanish",
     "language",
@@ -41,7 +58,7 @@
    "id": 68,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 2,
+   "sortOrder": 3,
    "tags": [
     "perfumes",
     "fragrance",
@@ -56,7 +73,7 @@
    "id": 66,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 3,
+   "sortOrder": 4,
    "tags": [
     "raj shamani",
     "mindset",
@@ -71,7 +88,7 @@
    "id": 64,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 4,
+   "sortOrder": 5,
    "tags": [
     "spanish",
     "language",
@@ -86,7 +103,7 @@
    "id": 62,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 5,
+   "sortOrder": 6,
    "tags": [
     "raj shamani",
     "advice",
@@ -101,7 +118,7 @@
    "id": 61,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 6,
+   "sortOrder": 7,
    "tags": [
     "spanish",
     "language",
@@ -116,7 +133,7 @@
    "id": 58,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 7,
+   "sortOrder": 8,
    "tags": [
     "books",
     "reading",
@@ -131,7 +148,7 @@
    "id": 57,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 8,
+   "sortOrder": 9,
    "tags": [
     "videos",
     "comfort zone",
@@ -146,7 +163,7 @@
    "id": 55,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 9,
+   "sortOrder": 10,
    "tags": [
     "quote",
     "law",
@@ -161,7 +178,7 @@
    "id": 54,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 10,
+   "sortOrder": 11,
    "tags": [
     "psychology",
     "influence",
@@ -176,7 +193,7 @@
    "id": 53,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 11,
+   "sortOrder": 12,
    "tags": [
     "quotes",
     "men",
@@ -191,7 +208,7 @@
    "id": 51,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 12,
+   "sortOrder": 13,
    "tags": [
     "success",
     "habits",
@@ -206,7 +223,7 @@
    "id": 48,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 13,
+   "sortOrder": 14,
    "tags": [
     "videos",
     "motivation",
@@ -221,7 +238,7 @@
    "id": 47,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 14,
+   "sortOrder": 15,
    "tags": [
     "psychology",
     "philosophy",
@@ -238,7 +255,7 @@
    "id": 46,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 15,
+   "sortOrder": 16,
    "tags": [
     "brain",
     "DMN",
@@ -256,7 +273,7 @@
    "id": 45,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 16,
+   "sortOrder": 17,
    "tags": [
     "athletes",
     "mindset",
@@ -274,7 +291,7 @@
    "id": 44,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 17,
+   "sortOrder": 18,
    "tags": [
     "fashion",
     "outfits",
@@ -291,7 +308,7 @@
    "id": 43,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 18,
+   "sortOrder": 19,
    "tags": [
     "Jim Rohn",
     "why",
@@ -308,7 +325,7 @@
    "id": 41,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 19,
+   "sortOrder": 20,
    "tags": [
     "mental strength",
     "mindset",
@@ -325,7 +342,7 @@
    "id": 39,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 20,
+   "sortOrder": 21,
    "tags": [
     "perfumes",
     "fragrances",
@@ -341,7 +358,7 @@
    "id": 38,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 21,
+   "sortOrder": 22,
    "tags": [
     "music",
     "funk",
@@ -359,7 +376,7 @@
    "id": 37,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 22,
+   "sortOrder": 23,
    "tags": [
     "street smarts",
     "human nature",
@@ -376,7 +393,7 @@
    "id": 36,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 23,
+   "sortOrder": 24,
    "tags": [
     "laws",
     "mental models",
@@ -393,7 +410,7 @@
    "id": 35,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 24,
+   "sortOrder": 25,
    "tags": [
     "perfumes",
     "mafia boss",
@@ -411,7 +428,7 @@
    "id": 34,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 25,
+   "sortOrder": 26,
    "tags": [
     "people",
     "trust",
@@ -428,7 +445,7 @@
    "id": 33,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 26,
+   "sortOrder": 27,
    "tags": [
     "psychology",
     "persuasion",
@@ -445,7 +462,7 @@
    "id": 30,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 27,
+   "sortOrder": 28,
    "tags": [
     "perfume",
     "fragrance",
@@ -463,7 +480,7 @@
    "id": 29,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 28,
+   "sortOrder": 29,
    "tags": [
     "perfume",
     "fragrance",
@@ -480,7 +497,7 @@
    "id": 28,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 29,
+   "sortOrder": 30,
    "tags": [
     "success",
     "decisions",
@@ -496,7 +513,7 @@
    "id": 24,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 30,
+   "sortOrder": 31,
    "tags": [
     "communication",
     "confidence",
@@ -512,7 +529,7 @@
    "id": 22,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 31,
+   "sortOrder": 32,
    "tags": [
     "productivity",
     "focus",
@@ -529,7 +546,7 @@
    "id": 20,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 32,
+   "sortOrder": 33,
    "tags": [
     "birthday wishes",
     "English phrases",
@@ -545,7 +562,7 @@
    "id": 16,
    "section": "Self Improvement",
    "sharedOn": "2026-12-12",
-   "sortOrder": 33,
+   "sortOrder": 34,
    "tags": [
     "learning",
     "game theory",
@@ -563,7 +580,7 @@
    "id": 14,
    "section": "Self Improvement",
    "sharedOn": "2026-12-12",
-   "sortOrder": 34,
+   "sortOrder": 35,
    "tags": [
     "habits",
     "gym",

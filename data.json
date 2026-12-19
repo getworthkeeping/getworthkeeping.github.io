@@ -3,6 +3,23 @@
  "subtitle": "The essentials, retained.",
  "items": [
   {
+   "creator": "@rajan15x",
+   "details": "Problem: quantum computers with Shor's algorithm break today's encryption, because it has a hidden pattern and that pattern is the weakness.\nSolution: lattice-based cryptography, a 1000-dimension mathematical geometry where quantum computers also fail.\n2D lattice: equal-distance dots like graph paper. Put a random red dot in the grid, closest dot is obvious in a second. That is the Closest Vector Problem.\n1000-D lattice: infinite paths, plus a little error added. That is Learning With Errors, b = As + e.\nWhy it holds: superposition, quantum circuits and qubits get lost in the multidimensional maze. No hidden pattern to exploit.\nNext step: banking and internet security move to lattice-based cryptography. NIST standardized it as FIPS 203, ML-KEM.\nEscape line: just add dimensions. He has a 1.5 hour lecture on YouTube.",
+   "id": 72,
+   "section": "AI and Tech Tools",
+   "sharedOn": "2026-12-19",
+   "sortOrder": 0,
+   "tags": [
+    "cryptography",
+    "quantum",
+    "security",
+    "lattice",
+    "ml-kem"
+   ],
+   "title": "Lattice cryptography: quantum-proof encryption",
+   "url": "https://www.instagram.com/reel/DgvM7AnSyd7/"
+  },
+  {
    "creator": "@annagillanii",
    "details": "Agar bura lag raha hai: music suno\nAgar overthink kar rahe ho: diary likho\nAgar low feel kar rahe ho: workout karo\nAgar confused ho: meditation karo\nAgar lag raha hai tum haar rahe ho: upar wale ke samne surrender kar lo",
    "id": 71,
@@ -808,7 +825,7 @@
    "id": 49,
    "section": "AI and Tech Tools",
    "sharedOn": "2026-12-18",
-   "sortOrder": 0,
+   "sortOrder": 1,
    "tags": [
     "chatgpt",
     "books",
@@ -823,7 +840,7 @@
    "id": 18,
    "section": "AI and Tech Tools",
    "sharedOn": "2026-12-16",
-   "sortOrder": 1,
+   "sortOrder": 2,
    "tags": [
     "AI engineering",
     "roadmap",
@@ -843,7 +860,7 @@
    "id": 11,
    "section": "AI and Tech Tools",
    "sharedOn": "2026-12-08",
-   "sortOrder": 2,
+   "sortOrder": 3,
    "tags": [
     "GitHub",
     "LLM",
@@ -860,7 +877,7 @@
    "id": 10,
    "section": "AI and Tech Tools",
    "sharedOn": "2026-12-08",
-   "sortOrder": 3,
+   "sortOrder": 4,
    "tags": [
     "GitHub",
     "diagram",
@@ -877,7 +894,7 @@
    "id": 9,
    "section": "AI and Tech Tools",
    "sharedOn": "2026-12-04",
-   "sortOrder": 4,
+   "sortOrder": 5,
    "tags": [
     "AI courses",
     "free",

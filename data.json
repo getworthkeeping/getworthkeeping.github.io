@@ -3,6 +3,39 @@
  "subtitle": "The essentials, retained.",
  "items": [
   {
+   "creator": "@codecroc",
+   "details": "Claim: internet pe puri tarah untraceable banna almost impossible hai.\nReel ka extreme setup, summary:\n1. Rooted Android burner phone, cash purchase, gloves aur mask, no receipt trail.\n2. SIM aur IMEI/IMSI identifiers device aur location se link ho sakte hain, isliye phone on karna hi exposure hai.\n3. Cell towers, Bluetooth, Wi-Fi aur location radios ping aur locate kar sakte hain, off rakho.\n4. Raspberry Pi based private network / wireless implant, MAC address randomize, advertising ID delete, personal Google account kabhi login nahi.\n5. HTTPS enforce, WireGuard VPN with kill switch, background data firewall, Tor Browser multiple relays se route karta hai.\n6. Cameras aur CCTV se bacho, factory reset.\nReality check:\n- Tapping someone else private network or rogue access point bina permission illegal ho sakta hai. Ye step follow mat karo.\n- VPN aur Tor IP chhupate hain, identity nahi. Ek personal login, same typing pattern, same timing, ya ek galti poori chain tod deti hai.\n- Rooted phone security updates aur app sandbox kamzor kar sakta hai, privacy ke naam par risk badh sakta hai.\n- IMEI serial number se location nahi batata, network registration aur tower records location de sakte hain.\nUseful legal version: separate browser profile, VPN with kill switch, Tor for sensitive browsing, ad ID reset, location off by default, minimal accounts, strong unique passwords, 2FA.",
+   "id": 82,
+   "section": "AI and Tech Tools",
+   "sharedOn": "2026-12-31",
+   "sortOrder": 0,
+   "tags": [
+    "privacy",
+    "cybersecurity",
+    "anonymous",
+    "Tor",
+    "VPN"
+   ],
+   "title": "Untraceable on internet: almost impossible",
+   "url": "https://www.instagram.com/reel/DhnjS3uKo2c/"
+  },
+  {
+   "creator": "@manish_talreja",
+   "details": "Paisa, gaadi aur body kisi ke paas bhi ho sakti hai. Asli gentleman ki pehchan uske code se hoti hai.\n1. Koi aadmi apni biwi, maa ya bachchon ke saath ho to usse behes, jhagda ya beizzati nahi. Hisaab baad mein bhi ho sakta hai, izzat saamne nahi.\n2. Jo raaz kisi ne bharose mein bataya, wo kabr tak tere saath. Nashe mein bhi nahi, gusse mein bhi nahi.\n3. Dost ki behen, dost ki ex aur dost ki biwi par nazar nahi. Ye line ek baar paar ki to dosti dobara nahi judti.\n4. Jisne bulaya, wo bill bhare. Aur jo bulakar aaye hi phone dekhne lage, wo gentleman nahi.\n5. Waiter, driver, guard aur safai wale se usi lehje mein baat karo jismein apne boss se baat karte ho. Aadmi ki asli tameez neeche walon se baaton mein dikhti hai.\n6. Udhaar liya hai to yaad dilane se pehle lauta. Jise apna paisa maangna pade, uski nazar mein teri izzat usi din kam ho jati hai.\n7. Kisi ki burai peeth peeche nahi. Jo kehna hai saamne keh, warna chup reh.\n8. Rishta khatam hua to uski burai, uski photos, uski baatein kisi ke saath share nahi. Jo kal teri thi, uski izzat aaj bhi teri zimmedari hai.\n9. Galti ho to khud aage badhkar bol, maaf karna meri galti thi. Ego se bada aadmi wo hai jo apni galti maan le.\n10. Sadak par koi gira ho, kisi ladki ko madad chahiye ya buzurg ko, to nazar mat chura, ruk. Gentleman wo hai jiske hone se ajnabi bhi surakshit mehsoos kare.\nGentleman koi brand ya kapda nahi hai. Ye wo principles hain jo jeete hain jab koi dekh nahi raha hota.",
+   "id": 78,
+   "section": "Self Improvement",
+   "sharedOn": "2026-12-21",
+   "sortOrder": 0,
+   "tags": [
+    "gentleman",
+    "character",
+    "respect",
+    "principles"
+   ],
+   "title": "Gentleman ke 10 code",
+   "url": "https://www.instagram.com/reel/DhKz9TPIkob/"
+  },
+  {
    "creator": "@talkwithanshh",
    "details": "Osho clip in the reel, attribution is the poster's:\nDhyan rakhne ki, jeene ki kala sikha deti hai ki jo upar le jata ho wahi main karunga, wahi sununga jo upar le jata ho, wahi pehnunga jo upar le jata ho, usi ko dekhunga jo upar le jata ho.\nJeevan ko sadhna banana hai to sab taraf se hamla karna padega, sab taraf se unchai ki taraf chot karni padegi. Agar veena bhi sunna to wahi jo upar le jati ho.\nAnsh ka summary: sirf positive cheezein laani hain apne dil mein, dimaag mein, apne thought mein. Ek bhi single negative thought, negative log, negative cheezein laani hi nahi hain apni life mein.\nAise thoughts aate bhi hain to seedha utho wahan se, apne mann ko turant distract karo.\nHar negative cheez ko cutoff karo, aur apni life ke har chhote hisse ko positivity se bhar do. Apne har thought ko asha, ummeed se bhar do. Now you will see the magic.",
    "id": 77,
@@ -24,7 +57,7 @@
    "id": 75,
    "section": "Self Improvement",
    "sharedOn": "2026-12-21",
-   "sortOrder": 0,
+   "sortOrder": 1,
    "tags": [
     "human nature",
     "street smart",
@@ -57,7 +90,7 @@
    "id": 74,
    "section": "Self Improvement",
    "sharedOn": "2026-12-21",
-   "sortOrder": 1,
+   "sortOrder": 2,
    "tags": [
     "identity",
     "dan koe",
@@ -90,7 +123,7 @@
    "id": 72,
    "section": "AI and Tech Tools",
    "sharedOn": "2026-12-19",
-   "sortOrder": 0,
+   "sortOrder": 1,
    "tags": [
     "cryptography",
     "quantum",
@@ -107,7 +140,7 @@
    "id": 71,
    "section": "Self Improvement",
    "sharedOn": "2026-12-19",
-   "sortOrder": 2,
+   "sortOrder": 3,
    "tags": [
     "mindset",
     "overthinking",
@@ -124,7 +157,7 @@
    "id": 70,
    "section": "Self Improvement",
    "sharedOn": "2026-12-19",
-   "sortOrder": 3,
+   "sortOrder": 4,
    "tags": [
     "spanish",
     "language",
@@ -140,7 +173,7 @@
    "id": 69,
    "section": "Self Improvement",
    "sharedOn": "2026-12-19",
-   "sortOrder": 4,
+   "sortOrder": 5,
    "tags": [
     "spanish",
     "language",
@@ -157,7 +190,7 @@
    "id": 68,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 5,
+   "sortOrder": 6,
    "tags": [
     "perfumes",
     "fragrance",
@@ -172,7 +205,7 @@
    "id": 66,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 6,
+   "sortOrder": 7,
    "tags": [
     "raj shamani",
     "mindset",
@@ -187,7 +220,7 @@
    "id": 64,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 7,
+   "sortOrder": 8,
    "tags": [
     "spanish",
     "language",
@@ -202,7 +235,7 @@
    "id": 62,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 8,
+   "sortOrder": 9,
    "tags": [
     "raj shamani",
     "advice",
@@ -217,7 +250,7 @@
    "id": 61,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 9,
+   "sortOrder": 10,
    "tags": [
     "spanish",
     "language",
@@ -232,7 +265,7 @@
    "id": 58,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 10,
+   "sortOrder": 11,
    "tags": [
     "books",
     "reading",
@@ -247,7 +280,7 @@
    "id": 57,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 11,
+   "sortOrder": 12,
    "tags": [
     "videos",
     "comfort zone",
@@ -262,7 +295,7 @@
    "id": 55,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 12,
+   "sortOrder": 13,
    "tags": [
     "quote",
     "law",
@@ -277,7 +310,7 @@
    "id": 54,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 13,
+   "sortOrder": 14,
    "tags": [
     "psychology",
     "influence",
@@ -292,7 +325,7 @@
    "id": 53,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 14,
+   "sortOrder": 15,
    "tags": [
     "quotes",
     "men",
@@ -307,7 +340,7 @@
    "id": 51,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 15,
+   "sortOrder": 16,
    "tags": [
     "success",
     "habits",
@@ -322,7 +355,7 @@
    "id": 48,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 16,
+   "sortOrder": 17,
    "tags": [
     "videos",
     "motivation",
@@ -337,7 +370,7 @@
    "id": 47,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 17,
+   "sortOrder": 18,
    "tags": [
     "psychology",
     "philosophy",
@@ -354,7 +387,7 @@
    "id": 46,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 18,
+   "sortOrder": 19,
    "tags": [
     "brain",
     "DMN",
@@ -372,7 +405,7 @@
    "id": 45,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 19,
+   "sortOrder": 20,
    "tags": [
     "athletes",
     "mindset",
@@ -390,7 +423,7 @@
    "id": 44,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 20,
+   "sortOrder": 21,
    "tags": [
     "fashion",
     "outfits",
@@ -407,7 +440,7 @@
    "id": 43,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 21,
+   "sortOrder": 22,
    "tags": [
     "Jim Rohn",
     "why",
@@ -424,7 +457,7 @@
    "id": 41,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 22,
+   "sortOrder": 23,
    "tags": [
     "mental strength",
     "mindset",
@@ -441,7 +474,7 @@
    "id": 39,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 23,
+   "sortOrder": 24,
    "tags": [
     "perfumes",
     "fragrances",
@@ -457,7 +490,7 @@
    "id": 38,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 24,
+   "sortOrder": 25,
    "tags": [
     "music",
     "funk",
@@ -475,7 +508,7 @@
    "id": 37,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 25,
+   "sortOrder": 26,
    "tags": [
     "street smarts",
     "human nature",
@@ -492,7 +525,7 @@
    "id": 36,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 26,
+   "sortOrder": 27,
    "tags": [
     "laws",
     "mental models",
@@ -509,7 +542,7 @@
    "id": 35,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 27,
+   "sortOrder": 28,
    "tags": [
     "perfumes",
     "mafia boss",
@@ -527,7 +560,7 @@
    "id": 34,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 28,
+   "sortOrder": 29,
    "tags": [
     "people",
     "trust",
@@ -544,7 +577,7 @@
    "id": 33,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 29,
+   "sortOrder": 30,
    "tags": [
     "psychology",
     "persuasion",
@@ -561,7 +594,7 @@
    "id": 30,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 30,
+   "sortOrder": 31,
    "tags": [
     "perfume",
     "fragrance",
@@ -579,7 +612,7 @@
    "id": 29,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 31,
+   "sortOrder": 32,
    "tags": [
     "perfume",
     "fragrance",
@@ -596,7 +629,7 @@
    "id": 28,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 32,
+   "sortOrder": 33,
    "tags": [
     "success",
     "decisions",
@@ -612,7 +645,7 @@
    "id": 24,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 33,
+   "sortOrder": 34,
    "tags": [
     "communication",
     "confidence",
@@ -628,7 +661,7 @@
    "id": 22,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 34,
+   "sortOrder": 35,
    "tags": [
     "productivity",
     "focus",
@@ -645,7 +678,7 @@
    "id": 20,
    "section": "Self Improvement",
    "sharedOn": "2026-12-18",
-   "sortOrder": 35,
+   "sortOrder": 36,
    "tags": [
     "birthday wishes",
     "English phrases",
@@ -661,7 +694,7 @@
    "id": 16,
    "section": "Self Improvement",
    "sharedOn": "2026-12-12",
-   "sortOrder": 36,
+   "sortOrder": 37,
    "tags": [
     "learning",
     "game theory",
@@ -679,7 +712,7 @@
    "id": 14,
    "section": "Self Improvement",
    "sharedOn": "2026-12-12",
-   "sortOrder": 37,
+   "sortOrder": 38,
    "tags": [
     "habits",
     "gym",
@@ -907,7 +940,7 @@
    "id": 49,
    "section": "AI and Tech Tools",
    "sharedOn": "2026-12-18",
-   "sortOrder": 1,
+   "sortOrder": 2,
    "tags": [
     "chatgpt",
     "books",
@@ -922,7 +955,7 @@
    "id": 18,
    "section": "AI and Tech Tools",
    "sharedOn": "2026-12-16",
-   "sortOrder": 2,
+   "sortOrder": 3,
    "tags": [
     "AI engineering",
     "roadmap",
@@ -942,7 +975,7 @@
    "id": 11,
    "section": "AI and Tech Tools",
    "sharedOn": "2026-12-08",
-   "sortOrder": 3,
+   "sortOrder": 4,
    "tags": [
     "GitHub",
     "LLM",
@@ -959,7 +992,7 @@
    "id": 10,
    "section": "AI and Tech Tools",
    "sharedOn": "2026-12-08",
-   "sortOrder": 4,
+   "sortOrder": 5,
    "tags": [
     "GitHub",
     "diagram",
@@ -976,7 +1009,7 @@
    "id": 9,
    "section": "AI and Tech Tools",
    "sharedOn": "2026-12-04",
-   "sortOrder": 5,
+   "sortOrder": 6,
    "tags": [
     "AI courses",
     "free",
@@ -1260,6 +1293,57 @@
    ],
    "title": "1000 bottles, one poisoned",
    "url": null
+  },
+  {
+   "id": 81,
+   "title": "100% signal, no noise: Elon Musk focus",
+   "section": "Self Improvement",
+   "tags": [
+    "focus",
+    "signal vs noise",
+    "Elon Musk",
+    "productivity",
+    "genius"
+   ],
+   "creator": "@kevinolearytv",
+   "sharedOn": "2026-12-22",
+   "sortOrder": 81,
+   "url": "https://www.instagram.com/reel/DenB6VsIyuc/",
+   "details": "What he is saying:\nKevin O'Leary says Elon Musk has almost no noise and is close to 100% signal.\nSignal means waking hours spent only on what matters: 60 seconds of every minute, every hour, across about 18 hours awake.\nNoise means family time sometimes, saying hi to a friend, doomscrolling social media, or playing guitar.\nWhy he says it:\nHe is explaining Musk's results and the tradeoff. That intensity makes Musk socially awkward, because normal social life is noise in this framing.\nHis claim: very few people in history reach genius level, and those who do are close to 100% signal.\nCaption point: intensity can come with social tradeoffs, but great achievers stay focused on their mission."
+  },
+  {
+   "id": 79,
+   "title": "Smart banna hai to books mat padho: 5 aadatein, sirf 3 batayi",
+   "section": "Self Improvement",
+   "tags": [
+    "habits",
+    "mirror gazing",
+    "reverse journaling",
+    "imagination",
+    "mindset"
+   ],
+   "creator": "",
+   "sharedOn": "2026-12-21",
+   "sortOrder": 79,
+   "url": "https://www.instagram.com/reel/DhKgEYTSKLd/",
+   "details": "Sach mein smart banna hai to books mat padho, ye 5 aadatein master kar lo. Reel mein sirf 3 batayi hain, baaki 2 comment YES DM funnel mein hain.\n1. Mirror gazing: roz 10 minute bas apni aankhon mein dekho. No phones, no baatein, sirf aap. Dheere dheere wo mask utarne lagega jo duniya ke saamne pehente ho.\n2. Reverse journaling: kal ka din aise likho jaise wo ho chuka hai, har action detail ke saath. Brain imagination aur real yaadon ko kaafi had tak ek jaisa process karta hai, to wo success ki practice karne lagta hai.\n3. Imaginary world building: dimaag mein aisi duniya banao jo sirf aapki ho. Galiyon ke naam rakho, buildings design karo. Imagination talent nahi, muscle hai, zyadatar log use train hi nahi karte."
+  },
+  {
+   "id": 80,
+   "title": "Entirely AI companies will demolish companies that are not: Musk",
+   "section": "AI and Tech Tools",
+   "tags": [
+    "Elon Musk",
+    "AI companies",
+    "automation",
+    "competition",
+    "spreadsheet analogy"
+   ],
+   "creator": "",
+   "sharedOn": "2026-12-22",
+   "sortOrder": 81,
+   "url": "https://www.instagram.com/reel/Dgkk5CYTPey/",
+   "details": "What he said:\nThis is from Moonshots with Peter Diamandis, episode 220, recorded Dec 22, 2025 at Giga Texas, released Jan 6, 2026.\nMusk: one laptop with a spreadsheet can outperform a skyscraper of several hundred human computers, meaning people whose job was doing calculations. If even a few cells in that spreadsheet were done manually, you could not compete with a spreadsheet done entirely by computer. Therefore companies that are entirely AI will demolish companies that are not. It will not be a contest.\nWhy he says it:\n1. The human cell is the bottleneck: a workflow moves at the speed of its slowest step. Put one human approval, one manual calculation, one person copying data between systems in an otherwise automated pipeline, and the whole pipeline runs at human speed, human hours, human error rate.\n2. Cost structure: AI work has near zero marginal cost per extra unit. Human work costs salary, management, training, attrition, and only runs about 8 hours a day. In a competitive market, the cheaper producer sets the price.\n3. Scale: software copies instantly. Hiring does not. An AI company can serve 10x customers tomorrow. A human company needs months of recruiting to do the same, and quality drops as it grows.\n4. Consistency: no fatigue, no mood, no quitting, no Monday effect. The millionth output is as good as the first.\n5. The forcing function: companies will keep humans doing work AI can do until a competitor that uses more AI forces them to change. Inertia is the only thing protecting human workflows, and competition removes inertia.\nWhere the analogy breaks:\n- Spreadsheet math is deterministic and verifiable. Most business work is not like that. Judgment, taste, trust, negotiation, liability, and relationships have no single right answer.\n- AI errors are correlated. One AI system with one wrong assumption makes the same mistake a million times, confidently, before anyone notices.\n- Regulation, physical work, distribution, brand, and proprietary data still gate outcomes. An AI-only company still needs owners, capital, a legal entity, and someone accountable when it harms someone.\n- Entirely AI is a direction, not a literal state. Even the extreme cases keep humans at ownership, judgment, and accountability points.\nEvidence so far:\nTiny AI teams with huge revenue per person are real. A verified one-person billion-dollar company is not, as of late 2026. The closest case, Medvi, did $401M in 2025 sales with two people, but leans on partners and contractors for doctors, pharmacy, shipping, and compliance. The headcount did not disappear, it moved outside the company.\nWhat it means for you:\nBuild where the workflow is digital, verifiable, and repeatable. Keep humans, including yourself, only at judgment, trust, and accountability points. Audit your own stack the way he audits the spreadsheet: every manual step in Orphilia, your job search, your briefings is a manual cell. Automate it, or have a reason it stays human."
   }
  ]
 }

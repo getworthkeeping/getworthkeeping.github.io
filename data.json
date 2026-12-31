@@ -3,6 +3,22 @@
  "subtitle": "The essentials, retained.",
  "items": [
   {
+   "creator": "@officiallyshahabb",
+   "details": "Satire hai, real advice nahi. LinkedIn par successful dikhne ke 8 performative tricks:\n1. Headline: Building the future of plumbing jaisa grand headline, billion dollar company wali feeling.\n2. Fancy cafe laptop photo: caption, Another day of building.\n3. Comment at scale: We're seeing the same thing at scale. Scale kya hai, kisi ko pata nahi.\n4. Industry leaders: post karo interesting conversations with industry leaders today, chahe barber se hi baat hui ho.\n5. DM synergies: Let's explore synergies bhejo, synergies kya hain kabhi explain mat karo.\n6. Big announcement: coming soon tease karo, announcement kabhi aaye hi na.\n7. Location NYC ya Dubai: aura farming local nahi hona chahiye.\n8. Thoughts: har post end karo Thoughts ke saath, jaise board meeting host kar rahe ho.\nReal lesson ulta hai: headline mein actual role aur proof, post mein specific result, comment mein specific insight. Vague buzzwords aura dete hain, trust nahi.",
+   "id": 83,
+   "section": "Jobs and Career",
+   "sharedOn": "2026-12-31",
+   "sortOrder": 0,
+   "tags": [
+    "LinkedIn",
+    "aura farming",
+    "satire",
+    "personal brand"
+   ],
+   "title": "Aura farm on LinkedIn: 8 satire tips",
+   "url": "https://www.instagram.com/reel/DhlMGxfuqPO/"
+  },
+  {
    "creator": "@codecroc",
    "details": "Claim: internet pe puri tarah untraceable banna almost impossible hai.\nReel ka extreme setup, summary:\n1. Rooted Android burner phone, cash purchase, gloves aur mask, no receipt trail.\n2. SIM aur IMEI/IMSI identifiers device aur location se link ho sakte hain, isliye phone on karna hi exposure hai.\n3. Cell towers, Bluetooth, Wi-Fi aur location radios ping aur locate kar sakte hain, off rakho.\n4. Raspberry Pi based private network / wireless implant, MAC address randomize, advertising ID delete, personal Google account kabhi login nahi.\n5. HTTPS enforce, WireGuard VPN with kill switch, background data firewall, Tor Browser multiple relays se route karta hai.\n6. Cameras aur CCTV se bacho, factory reset.\nReality check:\n- Tapping someone else private network or rogue access point bina permission illegal ho sakta hai. Ye step follow mat karo.\n- VPN aur Tor IP chhupate hain, identity nahi. Ek personal login, same typing pattern, same timing, ya ek galti poori chain tod deti hai.\n- Rooted phone security updates aur app sandbox kamzor kar sakta hai, privacy ke naam par risk badh sakta hai.\n- IMEI serial number se location nahi batata, network registration aur tower records location de sakte hain.\nUseful legal version: separate browser profile, VPN with kill switch, Tor for sensitive browsing, ad ID reset, location off by default, minimal accounts, strong unique passwords, 2FA.",
    "id": 82,
@@ -107,7 +123,7 @@
    "id": 73,
    "section": "Jobs and Career",
    "sharedOn": "2026-12-19",
-   "sortOrder": 0,
+   "sortOrder": 1,
    "tags": [
     "recruitment",
     "agencies",
@@ -872,7 +888,7 @@
    "id": 65,
    "section": "Jobs and Career",
    "sharedOn": "2026-12-18",
-   "sortOrder": 1,
+   "sortOrder": 2,
    "tags": [
     "recruiter",
     "job search",
@@ -887,7 +903,7 @@
    "id": 42,
    "section": "Jobs and Career",
    "sharedOn": "2026-12-18",
-   "sortOrder": 2,
+   "sortOrder": 3,
    "tags": [
     "interview",
     "introduction",
@@ -903,7 +919,7 @@
    "id": 19,
    "section": "Jobs and Career",
    "sharedOn": "2026-12-17",
-   "sortOrder": 3,
+   "sortOrder": 4,
    "tags": [
     "2027 predictions",
     "career",
@@ -923,7 +939,7 @@
    "id": 8,
    "section": "Jobs and Career",
    "sharedOn": "2026-12-12",
-   "sortOrder": 4,
+   "sortOrder": 5,
    "tags": [
     "jobs",
     "cold email",
